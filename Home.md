@@ -7,7 +7,8 @@
 
 > 인용문입니다.
 
-₩₩₩
+'''
+puplic class HelloWorld {
 
-ㅇ
-₩₩₩
+}
+'''
